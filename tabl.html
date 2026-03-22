@@ -1,0 +1,99 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stylet.css">
+    <title>tabll</title>
+</head>
+<body>
+    <h1 class="Glav">
+        <strong>Форма заказа товаров</strong>
+    </h1>
+    <table border="1" cellpadding="4" cellspacing="0" >
+        <tr>
+        <tr class="LOL">
+            <td>
+                <label for="">
+                    Фамилия
+                    <input style="width: 180px;" type="text" name="" id="" required>
+                 </label>
+                 <td class="KEK" rowspan="4">
+                    <p style="text-align: center; font-size: 20px;"><strong>Доставка</strong></p>
+                 <form action="">
+                    <input type="radio" name="Почта" value="Почта">
+                    Почта
+                    <br>
+                    <input type="radio" name="Курьер" value="Курьер">
+                    Курьер
+                    <br>
+                    <input type="radio" name="Самовывоз" value="Самовывоз" checked>
+                    Самовывоз
+                    <br>
+                 </form>
+                 </td>
+            </td>
+        </tr >
+        <tr class="LOL">
+            <td>
+                <label for="">
+                    Пароль
+                    <input style="width: 180px;" type="password" name="" id="" maxlength="8" required>
+                 </label>
+            </td>
+        </tr >
+        <tr class="LOL">
+            <td>
+                <label for="">
+                    Адресс получателя
+                    <input style="width: 180px;" type="email" name="email" id="email" required>
+                 </label>
+            </td>
+        </tr>
+        <tr class="LOL">
+            <td>
+                <label for="">
+                    Количество
+                    <input type="number" name="Количество" id="" min="0" max="100" style="width: 180px;" required>
+                 </label>
+            </td>
+        </tr>
+        <tr>
+            <td rowspan="5">
+                <div class="LOL">
+                    Наиминование товара
+                    <select name="myselect" id="">
+                        <option value="1">Конфеты</option>
+                        <option value="2">Мясо</option>
+                        <option value="3">Рыба</option>
+                        <option value="2">Молочка</option>
+                    </select>
+                 </div>
+                 
+            </td>
+            <td>
+                <em>Требуется приходной ордер</em>
+                <input type="checkbox" name="" value="" checked>
+            </td>
+        </tr>
+        <tr>
+            
+            <td>
+                <p><strong>Дополнительная информация:</strong></p>
+                 <textarea name="Доп инф" id="Инфа" cols="28px" rows="7px"></textarea>
+            </td>
+        </tr>
+        </tr>
+        <tr>
+            <td style="text-align:center;">
+                <form action="index.php" method="post">
+                <input type="submit" name="Отправить" value="Отправить">
+                <button type="reset">Обновить</button>
+                </form>
+            </td>
+            </tr>
+            
+        </tr>
+    </table>
+    
+</body>
+</html>
